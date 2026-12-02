@@ -14,7 +14,9 @@
   <a href="https://www.linkedin.com/in/yash-chitransh-4b108b2aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<h3 align="center">Mathematics is my foundation. Data is my medium. Insights are my output.</h3>
+<h3 align="center"><i>“The true logic for this world is the calculus of probabilities.”</i></h3>
+<p align="center">— James Clerk Maxwell, in a letter to Lewis Campbell, 1850</p>
+
 <p align="center"><b>Mathematics-driven Data Scientist · Researcher · Builder</b></p>
 
 I'm an M.Sc. student in Mathematics & Scientific Computing at **NIT Warangal**. Most of my work asks one question: **when a model gives you a range, can you trust it?** I measure how honest forecast uncertainty really is, correct it with conformal prediction, and build the systems around it, from SQL databases to dashboards.
