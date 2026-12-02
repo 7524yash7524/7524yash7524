@@ -13,8 +13,8 @@
   @media (prefers-reduced-motion: reduce) { .bar,.val,.gap,.tgt { animation:none !important; opacity:1 } }
 </style>
 <rect x=".5" y=".5" width="899" height="299" rx="16" fill="url(#bg)" stroke="#2a3557"/>
-<text class="ttl" x="28" y="36">Chronos-2 calibration audit · Sensex/Nifty · 16-day horizon</text>
-<text class="st" x="28" y="58">Nominal 80% intervals covered only 71–75% of outcomes beyond day 1 · axis starts at 60%</text>
+<text class="ttl" x="28" y="36">Chronos-2 calibration audit · Sensex · 16-day horizon</text>
+<text class="st" x="28" y="58">80% intervals covered only 70.7–75.4% at days 2, 16 and 30 · axis starts at 60%</text>
 <line x1="250.0" y1="82" x2="250.0" y2="252" class="tk"/><text class="tl" x="250.0" y="270" text-anchor="middle">60%</text><line x1="368.0" y1="82" x2="368.0" y2="252" class="tk"/><text class="tl" x="368.0" y="270" text-anchor="middle">65%</text><line x1="486.0" y1="82" x2="486.0" y2="252" class="tk"/><text class="tl" x="486.0" y="270" text-anchor="middle">70%</text><line x1="604.0" y1="82" x2="604.0" y2="252" class="tk"/><text class="tl" x="604.0" y="270" text-anchor="middle">75%</text><line x1="722.0" y1="82" x2="722.0" y2="252" class="tk"/><text class="tl" x="722.0" y="270" text-anchor="middle">80%</text><line x1="840.0" y1="82" x2="840.0" y2="252" class="tk"/><text class="tl" x="840.0" y="270" text-anchor="middle">85%</text>
 <text class="nm" x="236" y="113" text-anchor="end">Target coverage</text>
 <rect x="250" y="92" width="590.0" height="30" rx="6" fill="#ffffff" fill-opacity=".04"/>
