@@ -86,7 +86,7 @@ audit      insert · update · delete
 
 ## 📄 Research and talks
 
-- **Paper:** Chronos-2 calibration audit on Sensex and Nifty 50, Yash Chitransh, SSRN, 2026. [doi.org/10.2139/ssrn.7300198](https://doi.org/10.2139/ssrn.7300198) · [code](https://github.com/7524yash7524/conformal-prediction_project)
+- **Paper:** *Regime-Conditional Miscalibration of Chronos-2 in Indian Equity Forecasting: A Calibration Audit with Conformal Correction*. Yash Chitransh, SSRN, 2026. [doi.org/10.2139/ssrn.7300198](https://doi.org/10.2139/ssrn.7300198) · [code](https://github.com/7524yash7524/conformal-prediction_project)
 - **Talk:** "The Confidence Trap", Department of Mathematics colloquium, NIT Warangal, October 2026.
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
