@@ -8,33 +8,90 @@
 
 <p align="center">
   <a href="https://7524yash7524.github.io"><img src="https://img.shields.io/badge/Website-7524yash7524.github.io-2DD4BF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Personal website"></a>
-  <a href="https://www.linkedin.com/in/yash-chitransh-4b108b2aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://medium.com/@ysrivastava470"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://doi.org/10.2139/ssrn.7300198"><img src="https://img.shields.io/badge/SSRN-Paper-1A5A96?style=for-the-badge" alt="SSRN paper"></a>
   <a href="https://github.com/sktime/sktime/pulls?q=is%3Apr+author%3A7524yash7524"><img src="https://img.shields.io/badge/sktime-contributor-0B4F6C?style=for-the-badge&logo=github&logoColor=white" alt="sktime contributor"></a>
+  <a href="https://medium.com/@ysrivastava470"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://www.linkedin.com/in/yash-chitransh-4b108b2aa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
+
+<h3 align="center">Mathematics is my foundation. Data is my medium. Insights are my output.</h3>
+<p align="center"><b>Mathematics-driven Data Scientist · Researcher · Builder</b></p>
+
+I'm an M.Sc. student in Mathematics & Scientific Computing at **NIT Warangal**. Most of my work asks one question: **when a model gives you a range, can you trust it?** I measure how honest forecast uncertainty really is, correct it with conformal prediction, and build the systems around it, from SQL databases to dashboards.
+
+**Interests:** time-series forecasting · uncertainty quantification · conformal prediction · financial analytics and risk · statistical learning · reproducible research
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
-## 👋 About Me
+## 🚀 Selected work
 
-**Mathematics is my foundation. Data is my medium. Insights are my output.**
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/7524yash7524/conformal-prediction_project"><img src="./assets/calibration.svg" alt="Chronos-2 on Sensex at a 16-day horizon: target 80%, raw 75.2%, after conformal correction 78.7%" width="100%"></a>
+<h3>📊 Chronos-2 Calibration Audit</h3>
+<b>Problem:</b> do a foundation model's 80% forecast intervals really cover 80% of outcomes?<br>
+<b>Approach:</b> rolling zero-shot Chronos-2 forecasts on Sensex and Nifty 50; coverage by horizon and volatility regime; split and adaptive conformal correction.<br>
+<b>Result:</b> 75.2% raw → 78.7% after adaptive conformal at day 16 (Sensex, 141 test windows). Calibration flips between volatility regimes as the horizon grows.<br>
+<b>Limit:</b> market data is not exchangeable, so the 80% guarantee does not fully hold.<br>
+<sub>Python · Chronos-2 · NumPy · statsmodels</sub><br>
+<a href="https://github.com/7524yash7524/conformal-prediction_project">Code</a> · <a href="https://doi.org/10.2139/ssrn.7300198">Paper (SSRN)</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/7524yash7524/customer-churn-risk-analytics"><img src="https://raw.githubusercontent.com/7524yash7524/customer-churn-risk-analytics/main/docs/dashboard.jpg" alt="Customer Retention Risk Dashboard" width="100%"></a>
+<h3>🎯 Customer Retention Risk & Targeting</h3>
+<b>Problem:</b> who is worth a retention offer, not just who is likely to leave?<br>
+<b>Approach:</b> gradient boosting with isotonic calibration, then customers ranked by expected return on a $50 offer.<br>
+<b>Result:</b> ROC-AUC 0.845 on 1,409 held-out customers; $122,995 expected net gain vs $27,164 for a "50%+ risk" rule.<br>
+<b>Limit:</b> the dollar figures are model expectations under illustrative cost and lift assumptions, not campaign results.<br>
+<sub>Python · scikit-learn · Streamlit</sub><br>
+<a href="https://github.com/7524yash7524/customer-churn-risk-analytics">Code</a> · <a href="https://customer-churn-risk-analytics-bogmrxieudfevykczcxoht.streamlit.app/">Live demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/7524yash7524/coverage-aware-guardrails"><img src="https://raw.githubusercontent.com/7524yash7524/coverage-aware-guardrails/main/docs/dashboard.jpg" alt="Coverage-Aware Guardrails dashboard" width="100%"></a>
+<h3>🛡️ Coverage-Aware Guardrails</h3>
+<b>Problem:</b> one global threshold on an AI checker's score over-flags some products and misses risk in others.<br>
+<b>Approach:</b> conformal risk control calibrated separately per use case, each with its own target miss rate, plus a review band.<br>
+<b>Result:</b> over 60 repeated runs the average miss rate tracked its target (5.05% vs 5%, 16.05% vs 15%). Accenture Innovation Challenge 2026, Round 2.<br>
+<b>Limit:</b> simulated data; a single run can be far off target, and it did not clearly beat a simpler per-bucket baseline.<br>
+<sub>Python · NumPy · Streamlit</sub><br>
+<a href="https://github.com/7524yash7524/coverage-aware-guardrails">Code</a> · <a href="https://coverage-aware-guardrails-dwuy4twdkxehhtjrvbkvgx.streamlit.app/">Live demo</a>
+</td>
+<td width="50%" valign="top">
 
-M.Sc. student at **NIT Warangal**, building end-to-end data science projects across
-time series forecasting, financial analytics, uncertainty quantification, and machine learning.
-I don't just use tools — I understand why they work.
+```text
+BankCore — double-entry ledger in SQL Server
 
-<p align="center">
-  <img src="./assets/terminal.svg" alt="Terminal: whoami yash_chitransh; focus: time series, uncertainty quantification, quant finance; git log of my sktime pull requests" width="100%">
-</p>
+transfer   account A ──▶ account B
+ledger     1 debit (A) + 1 credit (B)
+trigger    Σ debits = Σ credits  ✔
+locks      A and B, in a fixed order
+audit      insert · update · delete
+```
 
-- 📈 Time series forecasting, from ARIMA/SARIMAX to foundation models like Chronos-2
-- 🎯 Uncertainty quantification and conformal prediction
-- 💹 Financial analytics and quant finance
+<h3>🏦 BankCore: Banking Database in SQL Server</h3>
+<b>Problem:</b> a bank database must never create or lose money, even when two transfers hit the same account at once.<br>
+<b>Approach:</b> T-SQL schema with a transfer procedure that locks rows in a fixed order, a trigger that rejects unbalanced postings, and audit triggers.<br>
+<b>Result:</b> 100,000+ synthetic transactions, integrity tests, and analytics with CTEs and window functions.<br>
+<b>Limit:</b> synthetic data; a learning project, not production banking software.<br>
+<sub>T-SQL · SQL Server</sub><br>
+<a href="https://github.com/7524yash7524/BankCore-SQLServer">Code</a>
+</td>
+</tr>
+</table>
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
-## 🌱 Open Source
+## 📄 Research and talks
+
+- **Paper:** Chronos-2 calibration audit on Sensex and Nifty 50, Yash Chitransh, SSRN, 2026. [doi.org/10.2139/ssrn.7300198](https://doi.org/10.2139/ssrn.7300198) · [code](https://github.com/7524yash7524/conformal-prediction_project)
+- **Talk:** "The Confidence Trap", Department of Mathematics colloquium, NIT Warangal, October 2026.
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
+
+## 🌱 Open source
 
 Contributing to [**sktime**](https://github.com/sktime/sktime), the unified Python framework for machine learning with time series.
 
@@ -42,71 +99,59 @@ Contributing to [**sktime**](https://github.com/sktime/sktime), the unified Pyth
   <img src="./assets/gitgraph.svg" alt="Git graph of my sktime pull requests: #11464 merged, #11469 and #11692 in review" width="100%">
 </p>
 
-| Pull request | What it does | Status |
-|---|---|---|
-| [#11464](https://github.com/sktime/sktime/pull/11464) · `CutoffSplitter` docs | Fixed the test-window formula in the docstring and added a fold diagram | 🟣 **Merged** |
-| [#11469](https://github.com/sktime/sktime/pull/11469) · `AutoETS` bug fix | Fixed `predict_interval` crashing for multiplicative models (seed passed nested in `simulate_kwargs`), with a regression test | 🟡 **In review** |
-| [#11692](https://github.com/sktime/sktime/pull/11692) · `StatsModelsTheta` | New forecaster interfacing statsmodels' `ThetaModel`, with prediction intervals | 🟡 **In review** |
+**Merged**
+
+| Pull request | What it changed |
+|---|---|
+| [#11464](https://github.com/sktime/sktime/pull/11464) · `CutoffSplitter` docs | Fixed the test-window formula in the docstring and added a fold diagram. Shipped in sktime 1.3.0 |
+
+**Open, in review**
+
+| Pull request | What it changes |
+|---|---|
+| [#11469](https://github.com/sktime/sktime/pull/11469) · `AutoETS` bug fix | `predict_interval` crashed for multiplicative models because the random seed was passed nested in `simulate_kwargs`. Fix plus a regression test |
+| [#11692](https://github.com/sktime/sktime/pull/11692) · `StatsModelsTheta` | A new forecaster interfacing statsmodels' `ThetaModel`, with prediction intervals |
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
-## 🎓 Education
-
-- **M.Sc. Mathematics & Scientific Computing** — National Institute of Technology, Warangal *(2025 – 2027)*
-- **B.Sc. Mathematics & Statistics** — University of Lucknow *(Completed)*
-- 🏅 **IIT JAM AIR 216** (Statistics)
-
-<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="./assets/orbit.svg" alt="Tech stack: Python, SQL, C++, R; pandas, NumPy, scikit-learn, statsmodels, sktime; Plotly, Matplotlib, Seaborn, Streamlit, Jupyter, Git, VS Code" width="100%">
-</p>
-
-<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
-
-## 🚀 Projects
-
-**Featured result:** how well Amazon's Chronos-2 foundation model is really calibrated on Indian equity indices.
-
-<p align="center">
-  <a href="https://doi.org/10.2139/ssrn.7300198"><img src="./assets/calibration.svg" alt="Chronos-2 calibration audit, 16-day horizon: target 80%, Chronos-2 raw 75.2%, after conformal correction 78.7%" width="100%"></a>
-</p>
+## 🧰 More projects
 
 | Project | What it shows | Stack |
 |---|---|---|
-| 📊 [Chronos-2 Calibration Audit](https://github.com/7524yash7524/conformal-prediction_project) · [SSRN paper](https://doi.org/10.2139/ssrn.7300198) | Amazon Chronos-2's 80% prediction intervals covered only 70.7–75.4% of Sensex/Nifty outcomes at days 2, 16 and 30. Coverage also depends on the volatility regime, and the pattern flips with the horizon. Conformal correction narrowed the gap (75.2% to 78.7% at 16 days) but did not fully close it | Python, Chronos-2, Conformal Prediction |
-| 🎯 [Customer Churn & Value-Based Targeting](https://github.com/7524yash7524/customer-churn-risk-analytics) | Calibrated Gradient Boosting model (ROC-AUC 0.845) that ranks telecom customers by expected retention ROI: $122,995 expected net gain vs. $27,164 when contacting everyone at 50%+ risk. Live dashboard | Python, Scikit-learn, Streamlit |
-| 🛡️ [Coverage-Aware Guardrails](https://github.com/7524yash7524/coverage-aware-guardrails) | Per-use-case Conformal Risk Control for AI response checking. Accenture Innovation Challenge 2026, Round 2. Live demo | Python, Streamlit |
-| 🏦 [BankCore](https://github.com/7524yash7524/BankCore-SQLServer) | SQL Server banking database: double-entry ledger enforced by triggers, concurrency-safe transfers, audit logging, 100K+ synthetic transactions | T-SQL |
-| 📈 [Sensex Forecasting](https://github.com/7524yash7524/Comparative-Evaluation-of-Classical-Statistical-Time-Series-Models-for-Equity-Index-Forecasting) | Nine classical forecasting models (AR to SARIMAX) compared on BSE Sensex. Best result 1.75% MAPE using USD/INR as an exogenous variable | Python, Statsmodels |
-| ♟️ [Chess Performance Dashboard + ML](https://github.com/7524yash7524/chess-dashboard-improved) | Win-probability classifier (ROC-AUC 0.838) and ARIMA rating forecaster with conformal intervals, on 3,797 personal Chess.com games | Python, Scikit-learn, Statsmodels, Streamlit |
-| 💊 [Antidiabetic Drug Forecasting](https://github.com/7524yash7524/antidiabetic-drug-forecasting-australia) | SARIMA forecast of antidiabetic drug prescriptions in Australia | Python, Statsmodels |
-| 🧪 [WQU Applied Data Science Lab](https://github.com/7524yash7524/WQU-Applied-Data-Science-Lab) | EDA, regression, time series, classification and financial modelling projects | Python, Pandas, Scikit-learn |
-| 🗺️ [India Census Visualization](https://github.com/7524yash7524/database-mini-project-on-India-Census) | Interactive district-level map of India Census 2011 data | Python, Streamlit, Plotly |
+| ⚡ [Energy Market Pulse](https://github.com/7524yash7524/energy-market-pulse) | Oil, gas and India power-mix data from Python into SQL, then ARIMA forecasts. Brent 1-month MAPE 6.33% vs 6.65% naive; its 80% range covered 91.7% of outcomes, so it was too cautious | Python, SQLite, statsmodels |
+| 📈 [Sensex model comparison](https://github.com/7524yash7524/Comparative-Evaluation-of-Classical-Statistical-Time-Series-Models-for-Equity-Index-Forecasting) | Nine classical models compared on BSE Sensex. Best: SARIMAX with USD/INR, 1.75% MAPE with a 20-day refit ([app](https://equity-index-forecasting.streamlit.app/)) | Python, statsmodels, Streamlit |
+| ♟️ [Chess Dashboard + ML](https://github.com/7524yash7524/chess-dashboard-improved) | Win-probability model (ROC-AUC 0.838) and ARIMA rating forecaster with conformal intervals, on 3,797 of my own games | Python, scikit-learn, statsmodels |
+| 📄 [Resume–JD Matcher](https://github.com/7524yash7524/resume-jd-matcher) | Scores resume-to-job fit with sentence embeddings and a skill list; tested with CI | Python, sentence-transformers, Streamlit |
+| 💊 [Antidiabetic Drug Forecasting](https://github.com/7524yash7524/antidiabetic-drug-forecasting-australia) | SARIMA forecast of monthly prescriptions in Australia: 7.90% MAPE vs 12.69% seasonal naive | Python, statsmodels |
+
+<p align="center">
+  <a href="https://github.com/7524yash7524/chess-dashboard-improved"><img src="./assets/chess.svg" alt="Chess x Machine Learning: 3,797 personal games, ROC-AUC 0.838, chess.com 888yashu888" width="100%"></a>
+</p>
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
-## 🧠 Currently Learning
+## 🎓 Education and achievements
 
-```
-Data Science Roadmap
-├── Time Series Analysis (ARIMA, SARIMA, SARIMAX) ✅
-├── Exploratory Data Analysis & Feature Engineering ✅
-├── SQL (MySQL, SQL Server) ✅
-├── Conformal Prediction & Uncertainty Quantification ✅
-├── Machine Learning (Scikit-Learn, Aurélien Géron) ✅
-├── Data Structures & Algorithms 🔄
-├── Deep Learning / NLP (from scratch: BoW → embeddings → RNN/LSTM → Transformer) 🔄
-└── LLMs & RAG (upcoming)
-```
+- **M.Sc. Mathematics & Scientific Computing**, National Institute of Technology Warangal (2025 – 2027)
+- **B.Sc. Mathematics & Statistics**, University of Lucknow
+- **IIT JAM, All India Rank 216** (Mathematical Statistics)
+- **HackerRank Orchestrate** (October 2026), a 24-hour AI agent hackathon: rank 472 of 4,094
 
-**Resources I'm following:** CampusX DSMP · WorldQuant University Applied Data Science Lab · Kaggle
+**Toolkit:** Python · SQL (SQL Server, SQLite) · pandas · NumPy · scikit-learn · statsmodels · sktime · Chronos-2 · Streamlit · Plotly · Matplotlib · Git · R (basics)
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
-## 🐍 Contribution Activity
+## ✍️ Writing
+
+I write on [Medium](https://medium.com/@ysrivastava470) to learn by teaching. Latest:
+
+- [How Do You Actually Measure "Trust"? PIT Histograms and Empirical Coverage, Explained](https://medium.com/towards-artificial-intelligence/how-do-you-actually-measure-trust-pit-histograms-and-empirical-coverage-explained-e5ba8786ecb7) · Towards AI
+- [Why "Accurate" Isn't the Same as "Trustworthy": Calibration vs. Accuracy in Forecasting](https://medium.com/towards-artificial-intelligence/why-accurate-isnt-the-same-as-trustworthy-calibration-vs-accuracy-in-forecasting-0dad54a0d098) · Towards AI
+- [The Rupee Knows Before the Market Does](https://medium.com/@ysrivastava470/title-the-rupee-knows-before-the-market-does-63f3ee46f4f9) · Sensex series, part 3
+
+**Now:** contributing forecasting fixes to sktime, and learning deep learning and NLP from first principles (bag of words → embeddings → RNN/LSTM → Transformer).
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
 <p align="center">
   <picture>
@@ -116,26 +161,13 @@ Data Science Roadmap
   </picture>
 </p>
 
-<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
-
-## ✍️ Writing
-
-I write about Data Science, Time Series, and Uncertainty Quantification on Medium.
-
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ysrivastava470)
-[![SSRN](https://img.shields.io/badge/SSRN-Paper-1A5A96?style=for-the-badge)](https://doi.org/10.2139/ssrn.7300198)
-
-<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
-
-## 🔗 Connect with Me
-
 <p align="center">
-  <a href="https://github.com/7524yash7524/chess-dashboard-improved"><img src="./assets/chess.svg" alt="Chess x Machine Learning: 3,797 personal games, ROC-AUC 0.838, chess.com 888yashu888" width="100%"></a>
+  <a href="https://7524yash7524.github.io">Website</a> ·
+  <a href="https://www.linkedin.com/in/yash-chitransh-4b108b2aa">LinkedIn</a> ·
+  <a href="https://medium.com/@ysrivastava470">Medium</a> ·
+  <a href="https://doi.org/10.2139/ssrn.7300198">SSRN</a> ·
+  <a href="https://www.chess.com/member/888yashu888">Chess.com</a>
 </p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-chitransh-4b108b2aa)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ysrivastava470)
-[![Chess.com](https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chess.com&logoColor=white)](https://www.chess.com/member/888yashu888)
 
 <p align="center">
   <img src="./assets/footer.svg" alt="First principles before abstractions — understand the math, then use the library." width="100%">
