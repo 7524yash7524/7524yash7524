@@ -17,7 +17,6 @@
 <h3 align="center"><i>“The true logic for this world is the calculus of probabilities.”</i></h3>
 <p align="center">— James Clerk Maxwell, in a letter to Lewis Campbell, 1850</p>
 
-<p align="center"><b>Mathematics-driven Data Scientist · Researcher · Builder</b></p>
 
 I'm an M.Sc. student in Mathematics & Scientific Computing at **NIT Warangal**. Most of my work asks one question: **when a model gives you a range, can you trust it?** I measure how honest forecast uncertainty really is, correct it with conformal prediction, and build the systems around it, from SQL databases to dashboards.
 
@@ -172,5 +171,5 @@ I write on [Medium](https://medium.com/@ysrivastava470) to learn by teaching. La
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="First principles before abstractions — understand the math, then use the library." width="100%">
+  <img src="./assets/footer.svg" alt="Far better an approximate answer to the right question, which is often vague, than an exact answer to the wrong question, which can always be made precise. John W. Tukey, 1962." width="100%">
 </p>
