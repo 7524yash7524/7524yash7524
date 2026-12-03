@@ -55,7 +55,7 @@ I'm an M.Sc. student in Mathematics & Scientific Computing at **NIT Warangal**. 
 <h3>🛡️ Coverage-Aware Guardrails</h3>
 <b>Problem:</b> one global threshold on an AI checker's score over-flags some products and misses risk in others.<br>
 <b>Approach:</b> conformal risk control calibrated separately per use case, each with its own target miss rate, plus a review band.<br>
-<b>Result:</b> over 60 repeated runs the average miss rate tracked its target (5.05% vs 5%, 16.05% vs 15%). Accenture Innovation Challenge 2026, Round 2.<br>
+<b>Result:</b> over 60 repeated runs the average miss rate stayed at or near its target (4.06% vs 5%, 15.61% vs 15%). Accenture Innovation Challenge 2026, Round 2.<br>
 <b>Limit:</b> simulated data; a single run can be far off target, and it did not clearly beat a simpler per-bucket baseline.<br>
 <sub>Python · NumPy · Streamlit</sub><br>
 <a href="https://github.com/7524yash7524/coverage-aware-guardrails">Code</a> · <a href="https://coverage-aware-guardrails-dwuy4twdkxehhtjrvbkvgx.streamlit.app/">Live demo</a>
