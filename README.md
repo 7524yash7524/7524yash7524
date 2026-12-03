@@ -97,7 +97,7 @@ audit      insert · update · delete
 Contributing to [**sktime**](https://github.com/sktime/sktime), the unified Python framework for machine learning with time series.
 
 <p align="center">
-  <img src="./assets/gitgraph.svg" alt="Git graph of my sktime pull requests: #11464 merged, #11469 and #11692 in review" width="100%">
+  <img src="./assets/gitgraph.svg" alt="Git graph of my sktime pull requests: #11464 and #11469 merged, #11692 in review" width="100%">
 </p>
 
 **Merged**
@@ -105,12 +105,12 @@ Contributing to [**sktime**](https://github.com/sktime/sktime), the unified Pyth
 | Pull request | What it changed |
 |---|---|
 | [#11464](https://github.com/sktime/sktime/pull/11464) · `CutoffSplitter` docs | Fixed the test-window formula in the docstring and added a fold diagram. Shipped in sktime 1.3.0 |
+| [#11469](https://github.com/sktime/sktime/pull/11469) · `AutoETS` bug fix | `predict_interval` crashed for multiplicative models because the random seed was passed nested in `simulate_kwargs`. Fix plus a regression test. Merged December 2026 |
 
 **Open, in review**
 
 | Pull request | What it changes |
 |---|---|
-| [#11469](https://github.com/sktime/sktime/pull/11469) · `AutoETS` bug fix | `predict_interval` crashed for multiplicative models because the random seed was passed nested in `simulate_kwargs`. Fix plus a regression test |
 | [#11692](https://github.com/sktime/sktime/pull/11692) · `StatsModelsTheta` | A new forecaster interfacing statsmodels' `ThetaModel`, with prediction intervals |
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
